@@ -67,7 +67,14 @@ run -all
 
 
 
-This testbench uses clock generation process and stimulus process with directed tests. Assertions are used for automatic verification.
+This project has a self-checking, direct-test testbench. It performs:
+
+- Reset Check
+- Full-Cycle Count Check
+- Mid-Count Reset Check
+- Resume-After-Reset Check.
+
+Status of the checks (Pass or Fail) mentioned above is readable straight from the ModelSim transcript without the need to inspect waveforms.
 
 
 
@@ -76,8 +83,6 @@ This testbench uses clock generation process and stimulus process with directed 
 
 
 Aleksa Pešić
-
-Digital design / FPGA learning project
 
 
 
